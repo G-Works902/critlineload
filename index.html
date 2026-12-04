@@ -17,7 +17,7 @@
 <body>
 <main>
 <h1>Critline Load プライバシーポリシー</h1>
-<p class="meta">G-Works　制定日 2026 年 11 月 4 日　改定日 2026 年 11 月 29 日</p>
+<p class="meta">G-Works　制定日 2026 年 11 月 4 日　改定日 2026 年 12 月 4 日　<a href="#en">English</a></p>
 
 <h2>1. 取り扱う情報</h2>
 <p>Critline Load（以下「本アプリ」）は、利用者が入力した案件名・客先・会社名・作業・設備名・班や担当者の名前・能力・工数・日程・納期回答の内容などの工程と負荷の情報を扱います。Critline Gantt と同じデータベースを使うため、Critline Gantt で入力した工程情報も読み書きします。</p>
@@ -49,6 +49,44 @@
 
 <h2>6. 改定</h2>
 <p>本ポリシーを改定するときは、このページで告知します。</p>
+
+<hr id="en">
+<h1 lang="en">Critline Load Privacy Policy</h1>
+<div lang="en">
+<p class="meta">G-Works　Established November 4, 2026　Revised December 4, 2026</p>
+
+<h2>1. Information handled</h2>
+<p>Critline Load ("the app") handles the scheduling and load information entered by the user: project names, clients and company names, tasks, machine names, names of crews and people, capacities, work hours, dates and delivery-date answers. As it uses the same database as Critline Gantt, it also reads and writes the scheduling information entered in Critline Gantt.</p>
+
+<h2>2. Where it is kept</h2>
+<p>This information is kept only in a database file on the user's PC (by default the "Critline" folder in Documents) or in a shared folder of the user's company chosen by the user. Backups are made in the same folder. Window positions and view settings are kept in the AppData folder of the user's PC (Critline\CritlineLoad.ini).</p>
+<p>When the user lets an AI assistant write (adopt a plan, change capacity, enter an order and so on) through the AI connection (section 3), a backup is made in the same folder just before each write, and a record of the write (date and time, the function used, the name of the AI assistant, the numbers of plans, projects and resources, the backup file name; no project names, reasons or other contents) is kept in the "database name.mcp-log" folder. PDF, Excel, PNG and CSV files exported by an AI assistant are saved in "Critline Load\Exports" in the Documents folder (or a folder chosen by the user).</p>
+
+<h2>3. Sending information outside</h2>
+<p>The app works without connecting to the internet and sends no entered information to anyone outside, G-Works included. It collects no usage data (telemetry) and shows no advertising.</p>
+<p>Purchases and the trial period are checked through the Microsoft Store, where information is handled under Microsoft's privacy statement.</p>
+<p>Only when the user chooses "Critline series apps" or "G-Works website" in the Help menu, the following pages open in the default browser or the Microsoft Store app. They never open automatically at start.</p>
+<ul>
+  <li>The Microsoft Store pages of the sister apps (Critline Gantt, Critline Board, Critline Report) (apps.microsoft.com)</li>
+  <li>The G-Works website (https://gworks-site.g-works-902.workers.dev/)</li>
+</ul>
+<p>The address of a Microsoft Store page carries a mark showing it was opened from the app (cid=critlineloadapp). It lets G-Works see in Microsoft's statistics where visitors came from; it contains no scheduling or load information and no information about the user's PC. The app itself sends nothing. Information on the pages opened is handled under the terms of each site (Microsoft, the G-Works website).</p>
+<p>CSV files and pasted tables read by "Import orders" are read on the user's PC and saved in the database only; they are not sent outside.</p>
+
+<h3>AI connection (MCP)</h3>
+<p>The app includes a helper program (critline-load-mcp.exe) through which AI assistants (such as Claude Desktop) can use the load and the plan. It is started on the same PC by an AI assistant only when the user has registered it with that AI assistant. The program itself does not connect to the internet and sends nothing to anyone outside, G-Works included.</p>
+<p>The program gives the scheduling and load information the AI assistant asks for (project names, clients, tasks, machine names, names of crews and people, capacities, work hours, dates, delivery-date answers and so on) to that AI assistant on the same PC. <b>The AI assistant may send what it receives to the servers of its provider (Anthropic for Claude), where it is handled under that provider's terms.</b> G-Works does not receive it. Whether to let an AI assistant read the schedule and load is for the user (company) to decide. Writes such as adopting a plan, writing back to Critline Gantt, changing capacity and entering orders are made only when the user has allowed them in the registration settings (--allow-write).</p>
+
+<h2>4. Exported files</h2>
+<p>Files exported as weekly work plans, delivery-date answer sheets (PDF), load tables (Excel), CSV and so on are managed by the user, who decides whether to give them to others.</p>
+
+<h2>5. Contact</h2>
+<p>G-Works　G.Works.902@gmail.com</p>
+
+<h2>6. Revisions</h2>
+<p>Revisions of this policy are announced on this page.</p>
+<p>If the Japanese and English versions differ, the Japanese version prevails.</p>
+</div>
 </main>
 </body>
 </html>
